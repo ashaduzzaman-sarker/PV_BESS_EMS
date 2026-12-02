@@ -1,0 +1,2 @@
+controller,objective_cost,grid_import_kwh,grid_export_kwh,battery_charge_kwh,battery_discharge_kwh,battery_throughput_kwh,pv_curtailment_kwh,minimum_soc_pct,maximum_soc_pct,initial_soc_pct,terminal_soc_pct,terminal_soc_deviation_pp,maximum_power_balance_error_kw,maximum_pv_allocation_error_kw,maximum_battery_energy_error_kwh
+Rule-based EMS,2.2960000000000003,19.9,5.663157894736841,14.736842105263158,19.000000000000004,33.736842105263165,0.0,20.0,90.0,50.0,20.0,-30.0,0.0,0.0,8.881784197001252e-16

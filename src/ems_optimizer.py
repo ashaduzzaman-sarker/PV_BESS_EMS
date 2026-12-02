@@ -1,4 +1,3 @@
-
 from pathlib import Path
 
 import numpy as np
@@ -45,7 +44,9 @@ PARAMS = {
 }
 
 
+
 def validate_inputs(df, p):
+
     required = [
         "hour", "pv_kw", "load_kw",
         "buy_price", "sell_price"
@@ -62,6 +63,14 @@ def validate_inputs(df, p):
     if df[required].isnull().any().any():
         raise ValueError("Input contains missing values.")
 
+    # Numeric data validation
+    for col in ["pv_kw", "load_kw", "buy_price", "sell_price"]:
+        if not pd.api.types.is_numeric_dtype(df[col]):
+            raise ValueError(f"{col} must be numeric.")
+
+        if not np.isfinite(df[col].to_numpy(dtype=float)).all():
+            raise ValueError(f"{col} contains non-finite values.")
+
     if (df["pv_kw"] < 0).any():
         raise ValueError("PV power cannot be negative.")
 
@@ -74,29 +83,59 @@ def validate_inputs(df, p):
     if (df["sell_price"] < 0).any():
         raise ValueError("Negative export price not supported.")
 
-    if not 0 <= p["minimum_soc"] <= p["initial_soc"] <= 1:
-        raise ValueError("Invalid initial/minimum SOC.")
+    # Battery parameter validation
+    capacity = p["battery_capacity_kwh"]
+    dt = p["time_step_hours"]
 
-    if not 0 <= p["minimum_soc"] <= p["terminal_soc"] <= 1:
-        raise ValueError("Invalid terminal SOC.")
+    if capacity <= 0 or dt <= 0:
+        raise ValueError("Capacity and timestep must be positive.")
 
-    if p["maximum_soc"] > 1:
-        raise ValueError("Maximum SOC cannot exceed 1.")
+    for key in [
+        "minimum_soc", "maximum_soc",
+        "initial_soc", "terminal_soc"
+    ]:
+        if not 0 <= p[key] <= 1:
+            raise ValueError(f"{key} must be between 0 and 1.")
 
     if p["minimum_soc"] >= p["maximum_soc"]:
         raise ValueError("Invalid SOC operating range.")
 
-    if not 0 < p["charge_efficiency"] <= 1:
-        raise ValueError("Invalid charge efficiency.")
+    if not (
+        p["minimum_soc"]
+        <= p["initial_soc"]
+        <= p["maximum_soc"]
+    ):
+        raise ValueError("Initial SOC outside operating limits.")
 
-    if not 0 < p["discharge_efficiency"] <= 1:
-        raise ValueError("Invalid discharge efficiency.")
+    if not (
+        p["minimum_soc"]
+        <= p["terminal_soc"]
+        <= p["maximum_soc"]
+    ):
+        raise ValueError("Terminal SOC outside operating limits.")
+
+    for key in [
+        "max_charge_kw",
+        "max_discharge_kw",
+        "grid_import_limit_kw",
+        "grid_export_limit_kw"
+    ]:
+        if p[key] < 0:
+            raise ValueError(f"{key} cannot be negative.")
+
+    for key in ["charge_efficiency", "discharge_efficiency"]:
+        if not 0 < p[key] <= 1:
+            raise ValueError(f"Invalid {key}.")
+
+    for key in ["battery_throughput_cost", "curtailment_cost"]:
+        if p[key] < 0:
+            raise ValueError(f"{key} cannot be negative.")
 
 
 def optimize_ems(df, p):
 
     validate_inputs(df, p)
-
+    df = df.reset_index(drop=True)
     T = len(df)
     dt = p["time_step_hours"]
     capacity = p["battery_capacity_kwh"]
