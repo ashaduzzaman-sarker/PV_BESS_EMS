@@ -1,0 +1,2 @@
+solver_status,objective_cost,grid_import_kwh,grid_export_kwh,battery_charge_kwh,battery_discharge_kwh,pv_curtailment_kwh,minimum_soc_pct,maximum_soc_pct,terminal_soc_pct,maximum_power_balance_error_kw
+Optimal,2.6899224439999996,31.844598399999995,11.399999999999999,19.9445984,18.0,0.0,20.0,90.0,50.0,4.440892098500626e-16

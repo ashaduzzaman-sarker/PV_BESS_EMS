@@ -1,0 +1,4 @@
+pandas>=2.2
+numpy>=1.26
+pulp>=pulp>=2.8,<4
+matplotlib>=3.8
