@@ -1,0 +1,4 @@
+hour,pv_kw,load_kw,buy_price,sell_price,pv_forecast_kw,load_forecast_kw,buy_price_forecast,sell_price_forecast,forecast_seed,forecast_level,nighttime_false_positive,false_positive_pv_hours,data_status
+13,8.0,4.4,0.2,0.09,8.890747270143113,4.873530093864263,0.2,0.09,303,severe,True,9,SYNTHETIC_EXPERIMENTAL
+14,7.0,4.2,0.18,0.08,9.019040044983353,3.7561119746291536,0.18,0.08,303,severe,True,9,SYNTHETIC_EXPERIMENTAL
+15,5.5,4.0,0.18,0.08,4.857016875132921,3.7685802943264592,0.18,0.08,303,severe,True,9,SYNTHETIC_EXPERIMENTAL
