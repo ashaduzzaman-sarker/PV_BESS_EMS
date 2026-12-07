@@ -2,6 +2,8 @@
 import numpy as np
 import pandas as pd
 
+from forecast_aware_rule_based_ems_v2 import run_forecast_aware_ems_v2
+from forecast_aware_rule_based_ems_v3 import run_forecast_aware_ems_v3
 from forecast_aware_rule_based_ems_v3_1 import (
     _robust_forecast_discharge_opportunity,
     run_forecast_aware_ems_v3_1,
@@ -80,8 +82,34 @@ def test_full_controller_physical_residuals():
     assert not ((out["charge_kw"] > 1e-9) & (out["discharge_kw"] > 1e-9)).any()
 
 
+def test_forecast_aware_controllers_do_not_use_future_actual_data():
+    df = sample_frame(8)
+    changed = df.copy()
+    changed.loc[5:, "pv_kw"] = 7.0
+    changed.loc[5:, "load_kw"] = 1.0
+    p = base_params()
+    dispatch_columns = [
+        "charge_kw", "discharge_kw", "grid_import_kw",
+        "grid_export_kw", "soc_end_pct",
+    ]
+
+    controllers = (
+        run_forecast_aware_ems_v2,
+        run_forecast_aware_ems_v3,
+        run_forecast_aware_ems_v3_1,
+    )
+    for controller in controllers:
+        original, _ = controller(df, p)
+        perturbed, _ = controller(changed, p)
+        pd.testing.assert_frame_equal(
+            original.loc[:4, dispatch_columns],
+            perturbed.loc[:4, dispatch_columns],
+        )
+
+
 if __name__ == "__main__":
     test_historical_quantile_is_nonpositive_and_causal()
     test_no_calibration_before_minimum_samples()
     test_full_controller_physical_residuals()
+    test_forecast_aware_controllers_do_not_use_future_actual_data()
     print("All v3.1 tests passed.")

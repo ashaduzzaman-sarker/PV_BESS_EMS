@@ -1,0 +1,6 @@
+metric,stage_415,stage_416_20pct,stage_417_scenario01_20pct,stage415_vs_stage416_abs_difference,stage415_vs_stage417_abs_difference,stage416_vs_stage417_abs_difference,tolerance,reproduction_pass
+realized_operating_cost,27.989091914810537,27.989091914810537,27.989091914810537,0.0,0.0,0.0,1e-05,True
+grid_import_kwh,266.554183473,266.554183473,266.554183473,0.0,0.0,0.0,1e-05,True
+grid_export_kwh,55.62773026000001,55.62773026000001,55.62773026000001,0.0,0.0,0.0,1e-05,True
+battery_throughput_kwh,246.76797304662696,246.76797304662696,246.76797304662696,0.0,0.0,0.0,1e-05,True
+curtailment_kwh,0.0,0.0,0.0,0.0,0.0,0.0,1e-05,True

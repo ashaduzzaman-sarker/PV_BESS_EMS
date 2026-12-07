@@ -1,0 +1,8 @@
+method,seed,numeric_finite,hour_alignment,initial_soc,soc_continuity,soc_bounds,power_limits,grid_limits,nonnegative_flows,no_simultaneous_battery_modes,no_simultaneous_grid_modes,no_battery_export,pv_allocation,load_balance,battery_energy_balance,aggregate_power_balance,terminal_soc,energy_soc_consistency,all_checks
+MILP,,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+GA,42101.0,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+GA,42102.0,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+GA,42103.0,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+PSO,42101.0,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+PSO,42102.0,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True
+PSO,42103.0,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True,True

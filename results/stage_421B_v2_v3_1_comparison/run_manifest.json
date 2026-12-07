@@ -1,0 +1,383 @@
+{
+  "controller_random_seed": null,
+  "controllers": [
+    "v2",
+    "v3_1"
+  ],
+  "dataset_classification": "synthetic controlled variations of a base profile",
+  "dataset_version": "stage_418_synthetic_forecasts",
+  "expected_runs": 360,
+  "experiment_id": "stage_421B_v2_v3_1_comparison",
+  "forecast_conditions": [
+    "perfect",
+    "moderate",
+    "severe"
+  ],
+  "input_manifest": [
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_01\\perfect.csv",
+      "sha256": "174affbac63b1c40726416172e61aec88ef52851052d3e87b5a9ef77dfb09237",
+      "size_bytes": 23949
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_01\\moderate.csv",
+      "sha256": "e688f24c757c36eaa71592b3bc34f888bf8dc31fb7d25b501c23b6a5d29ce163",
+      "size_bytes": 30156
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_01\\severe.csv",
+      "sha256": "601bcd4459f91777c3d2ecf003f49767c3562f43898aa81d44527748f9032a07",
+      "size_bytes": 29852
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_02\\perfect.csv",
+      "sha256": "a892596106bfa8773fb73cf25e3bac53e2d7c2097f1264cd131e73f1c7579c19",
+      "size_bytes": 42365
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_02\\moderate.csv",
+      "sha256": "b7862ed662a0441d0be3bba9f8889aaefc652b0bbb908d7338616b8928dae8ec",
+      "size_bytes": 42890
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_02\\severe.csv",
+      "sha256": "06dd1dd070f2646ff2f43d612cf2f6b467856ba168693d46dc87d81aab2d5283",
+      "size_bytes": 42575
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_03\\perfect.csv",
+      "sha256": "835188322096eb47eaf2724a5c8e0fb904c223ee51fbefed83e17eae5ba40bd5",
+      "size_bytes": 42301
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_03\\moderate.csv",
+      "sha256": "89cc201887d51bcf1214262eccc45fc0751b5558a42f591ce92122580e8cd5ba",
+      "size_bytes": 43001
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_03\\severe.csv",
+      "sha256": "1c00f151cf384c5dced17766dc908c7617e554bf23dc72b24e020b5af81243a6",
+      "size_bytes": 42667
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_04\\perfect.csv",
+      "sha256": "d1c879b91b620c987751c50840f30b32e2abd0cbd2d52ff005faf1138584ea1d",
+      "size_bytes": 42585
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_04\\moderate.csv",
+      "sha256": "24e80fa5ce8f5896e3518c81bbc5f3aaf78d25a788e4d9e8bc70674812178c63",
+      "size_bytes": 43208
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_04\\severe.csv",
+      "sha256": "7d7ca6252fb6032cb7ad57466fe6644db7687f5e2e7c1805b3f68229f75d9e58",
+      "size_bytes": 42872
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_05\\perfect.csv",
+      "sha256": "b1c77edaa2cae764cbcc8cde0b88a1e03bb5039d3898cbb3adb589fdc0bc57e3",
+      "size_bytes": 42555
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_05\\moderate.csv",
+      "sha256": "e3dea0584efb05b50d6cc7bbc8b17045b37836537c08d5d9ad3a951f79d62304",
+      "size_bytes": 43090
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_05\\severe.csv",
+      "sha256": "e471b399660dc9fd75cafbaa1ba4575f78b2c6aee58ae22b4de4055895d0105b",
+      "size_bytes": 42764
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_06\\perfect.csv",
+      "sha256": "e84181e34c289192543e92e3411cc93a62894334697b351c00dbd0af312f5198",
+      "size_bytes": 42457
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_06\\moderate.csv",
+      "sha256": "60a1e187052815711a7521be3112f03f5420ded449f7b42cde994283a121e65c",
+      "size_bytes": 42952
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_06\\severe.csv",
+      "sha256": "2178a000ba0b2fda837678e3055e600b9145c2f0f657b968810561f0a4c93024",
+      "size_bytes": 42604
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_07\\perfect.csv",
+      "sha256": "86260c91f8701f32bb85b726f60e65d631b4a165074ea59336b99d8844aa685f",
+      "size_bytes": 42579
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_07\\moderate.csv",
+      "sha256": "f4b02aa8775c307f7465360354d3f0e84ac22822290a5aa203899dcbc09241f6",
+      "size_bytes": 43066
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_07\\severe.csv",
+      "sha256": "ff90796136eb36982a0971857cc6d0203e51905629806a245c591e7f8eac82e1",
+      "size_bytes": 42736
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_08\\perfect.csv",
+      "sha256": "d798de2565125d8cee029c7365fa45284c9efa46eadbc54055b9c899532031ac",
+      "size_bytes": 42399
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_08\\moderate.csv",
+      "sha256": "cf7fde5343614107c4f1770b535216cd37177ee218cff3e14f9be292772983a9",
+      "size_bytes": 43138
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_08\\severe.csv",
+      "sha256": "ea6aeb7f714ebff61e00c0f369b5a552946496d058c8b0873d98cd00486d95db",
+      "size_bytes": 42809
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_09\\perfect.csv",
+      "sha256": "5935bfa366a6477ccbb0d6d96bf60d900f5ff85bc60e377da546068bca290cbc",
+      "size_bytes": 42557
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_09\\moderate.csv",
+      "sha256": "f241f532cff41ff66f22c0c4450495091402dbeda430de2614b2f655abe268a5",
+      "size_bytes": 43121
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_09\\severe.csv",
+      "sha256": "44c684a21f5c7c6fb0aee100be419059c7418967886278cff3ac518af1356e46",
+      "size_bytes": 42812
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_10\\perfect.csv",
+      "sha256": "915d111d694a698d3a8c1dbead63ce7d50b5eb168e13d20234cfd3d009b1abd1",
+      "size_bytes": 42711
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_10\\moderate.csv",
+      "sha256": "2fdeb8e61e1523adf6a264b90395937977cfe7223769a9c736c14456761d6661",
+      "size_bytes": 43168
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_10\\severe.csv",
+      "sha256": "ea0b02d32650253edd70b02fe5efc6f8474c98d288215a09fd0641f196010ca8",
+      "size_bytes": 42837
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_11\\perfect.csv",
+      "sha256": "5ea43f5ff690d97b2c7b4a4d93fd7430e7f49bfc46fdb01de34d3eac2405632b",
+      "size_bytes": 42629
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_11\\moderate.csv",
+      "sha256": "c4e50b719b5f87a8c426d9ba7cd43aa908e240c75f8237b415323e41352a5954",
+      "size_bytes": 43309
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_11\\severe.csv",
+      "sha256": "05857f1b3d0a83de06c747d77fef47c714fc54af5217172bfc2ca45c305c2453",
+      "size_bytes": 42977
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_12\\perfect.csv",
+      "sha256": "71a8abfdb7fac24a2b0b409db92f83ec56d58f184ef87f2722e890806eb1c8bb",
+      "size_bytes": 42627
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_12\\moderate.csv",
+      "sha256": "54f120806cd1babdca2f549a00c39e25a9b04cbae83e5a4bb99223fdd53b6ec4",
+      "size_bytes": 43165
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_12\\severe.csv",
+      "sha256": "ad14c0204479ac77f0c6e1111304c0ce9b34f6188e0ddb015fdd33dd189d5a06",
+      "size_bytes": 42837
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_13\\perfect.csv",
+      "sha256": "dbf2c9c9e650a7a340156e42d9ae17b0f10142187937eabb4ad6adb92b5aa286",
+      "size_bytes": 42651
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_13\\moderate.csv",
+      "sha256": "17d4e83add4e6111ee2d3362d00853478770d6a8b4313385aa40b3a9b80555d2",
+      "size_bytes": 43223
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_13\\severe.csv",
+      "sha256": "280ff852ad90a78028598eaad2dbefc20f815dffdcc5349e3b21ff31082ce4e5",
+      "size_bytes": 42897
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_14\\perfect.csv",
+      "sha256": "8ef52fab1b10b0b14c2d1e2e622979bd737356514670a4a9fcbd732e081732c0",
+      "size_bytes": 42715
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_14\\moderate.csv",
+      "sha256": "631185215150bfbc92be8cded26c94b0acae606a04c414a1d0c6fa66bacd14e6",
+      "size_bytes": 43366
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_14\\severe.csv",
+      "sha256": "6f4f4b1052185d5bf1d8a9446c0cd07b14136e8bf8f20bddb86e9af787fe332a",
+      "size_bytes": 43036
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_15\\perfect.csv",
+      "sha256": "f56a82ee42c64c1cda8e6d4ae23c4a727fbb7cf92d18a0ec1576877ddb3f94c6",
+      "size_bytes": 42717
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_15\\moderate.csv",
+      "sha256": "8da040ed1f30181d41334a5cec08e59b8f5a51b66a7ffdc20147afcb8ed42bf4",
+      "size_bytes": 43283
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_15\\severe.csv",
+      "sha256": "b072e6a18aa720a693a86e8fe618f17c264074c7594a0a4c2ddf3c54df78c7c4",
+      "size_bytes": 42926
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_16\\perfect.csv",
+      "sha256": "a3ab5b1e5b86526d67a113b9f1ace8cc02e18d792c495d2a46326b616e6364a0",
+      "size_bytes": 42635
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_16\\moderate.csv",
+      "sha256": "37fc6dd1096b7a3045238cfa6cc0baea61e39d2e32ab604f5e21c9b4586579bc",
+      "size_bytes": 43159
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_16\\severe.csv",
+      "sha256": "53266933a3f7b6b747fe06a1df22b0ed0b2afb6edbbe06bc7e22b1caf759af1e",
+      "size_bytes": 42818
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_17\\perfect.csv",
+      "sha256": "26a5ca29e9e84be6101ce7dd076acebbd5f23aa0ca31f36518eced20c7d15424",
+      "size_bytes": 42623
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_17\\moderate.csv",
+      "sha256": "7f9c72a220fbaeb51793e3a56d1b79a91d8683f682cb03f8c0f5bc2e7ded02d2",
+      "size_bytes": 43177
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_17\\severe.csv",
+      "sha256": "bc2408f05954396896a946abc7ddba076fa74d2f5286b83ff59ae163ae3c659f",
+      "size_bytes": 42859
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_18\\perfect.csv",
+      "sha256": "d82b96019f1e6feb0a98bbcad972ebf46f658948e8f6d4130178367e64325902",
+      "size_bytes": 42659
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_18\\moderate.csv",
+      "sha256": "770d5bb228c9d8587bc99b315515f6cfdb2925d26c9a78aca0a4d6ead0683f96",
+      "size_bytes": 43193
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_18\\severe.csv",
+      "sha256": "d81264f6f9c6073be6522bf45369f078f1b91eeb328688a60fe90885d9d9853a",
+      "size_bytes": 42883
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_19\\perfect.csv",
+      "sha256": "732ed9ec08f9b7041f4fc0be791c4166e67bd0448b75ba3bcd0f4a2f3e7af217",
+      "size_bytes": 42463
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_19\\moderate.csv",
+      "sha256": "b5a048c2d8d1b5e8d62404d6ebd5ab7a9c964efad1775cbf8b3392ee6090b3fb",
+      "size_bytes": 42994
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_19\\severe.csv",
+      "sha256": "f8ed2264454c0ba0598852378951e0efbbbe73abf3104c8669197522eb17b119",
+      "size_bytes": 42694
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_20\\perfect.csv",
+      "sha256": "dfe50253737df1d6138d243a6896fc97f437d3ff20f5acf1a565cff631811105",
+      "size_bytes": 42595
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_20\\moderate.csv",
+      "sha256": "2c2d700776dfdf3c05d97abfb2684f55b5aff1e6c73eca23d34de3d00ab2e7f4",
+      "size_bytes": 43188
+    },
+    {
+      "path": "data\\forecasts\\stage_418\\scenario_20\\severe.csv",
+      "sha256": "84f32a849ae96bd6f451d384f8fda7acc857213a57b9f01ff0ea77112e277ccd",
+      "size_bytes": 42856
+    }
+  ],
+  "manifest_sha256": "b6e0cfc19a4c308f08e17e0b067450fab4cb3b48fad5bedd02dff663c1df473c",
+  "minimum_soc_policies": [
+    20,
+    30,
+    40
+  ],
+  "parameter_base": {
+    "battery_capacity_kwh": 20.0,
+    "battery_throughput_cost": 0.005,
+    "charge_efficiency": 0.95,
+    "curtailment_cost": 0.001,
+    "discharge_efficiency": 0.95,
+    "grid_export_limit_kw": 10.0,
+    "grid_import_limit_kw": 15.0,
+    "initial_soc": 0.5,
+    "max_charge_kw": 5.0,
+    "max_discharge_kw": 5.0,
+    "maximum_soc": 0.9,
+    "minimum_soc": 0.2,
+    "terminal_soc": 0.5,
+    "time_step_hours": 1.0
+  },
+  "physical_tolerance": 1e-06,
+  "pilot_scenario_id": 1,
+  "prediction_horizon_steps": 12,
+  "scenario_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "software": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "python": "3.12.10"
+  },
+  "source_sha256": {
+    "src\\compare_stage_421A1_controllers.py": "42b67682083717d1b4c53ef618946c400f1caff8dd6df9ba85815740fdfa70da",
+    "src\\forecast_aware_rule_based_ems_v2.py": "c5fdbbbdf7dacf325c13bd410c6aba12f700bb984a503e770b5c017af37cfb26",
+    "src\\forecast_aware_rule_based_ems_v3_1.py": "8db7a065b7b868947bcbdc0163c901d817ae4b44bf29be5d1b8c7d519fb3f58a",
+    "src\\run_stage_421B_comparison.py": "6fb6aecf458f692d6aaf74022fbf0705721223cce057e4acdc84fbecddf37153"
+  },
+  "statistical_inference": "Descriptive scenario summaries only; scenarios are synthetic variations, not independent observed datasets.",
+  "terminal_soc_tolerance_pp": 0.01,
+  "v3_1_parameters": {
+    "terminal_error_quantile": 0.1,
+    "terminal_error_window": 24,
+    "terminal_min_error_samples": 6
+  }
+}

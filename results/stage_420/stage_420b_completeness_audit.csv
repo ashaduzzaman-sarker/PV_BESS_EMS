@@ -1,0 +1,11 @@
+check,observed,expected,passed,note
+Stage 4.15 summary rows,1,1,True,
+Stage 4.16 reserve policies,3,3,True,
+Stage 4.17 experiment rows,60,60,True,
+Stage 4.17 unique scenarios,20,20,True,
+Stage 4.18 experiment rows,180,180,True,
+Stage 4.18 unique scenarios,20,20,True,
+Stage 4.17 validation,60,60,True,
+Stage 4.18 validation,180,180,True,
+Stage 4.17 duplicate combinations,0,0,True,
+Stage 4.18 duplicate combinations,0,0,True,

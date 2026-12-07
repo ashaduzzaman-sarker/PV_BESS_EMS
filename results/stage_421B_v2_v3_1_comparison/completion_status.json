@@ -1,0 +1,14 @@
+{
+  "completed_dispatches": 360,
+  "cost_eligible_pairs": 146,
+  "elapsed_seconds": 99.76595499999894,
+  "expected_runs": 360,
+  "experiment_id": "stage_421B_v2_v3_1_comparison",
+  "manifest_sha256": "b6e0cfc19a4c308f08e17e0b067450fab4cb3b48fad5bedd02dff663c1df473c",
+  "physical_validations_passed": 360,
+  "status": "completed",
+  "terminal_targets_met_by_controller": {
+    "v2": 146,
+    "v3_1": 180
+  }
+}

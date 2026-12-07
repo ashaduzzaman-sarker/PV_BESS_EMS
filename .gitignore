@@ -2,9 +2,9 @@ __pycache__/
 *.pyc
 .pytest_cache/
 .venv/
-results_new/
-results_quick/
+# results_new/
+# results_quick/
 **/_work/
 .DS_Store
-results/
-data/
+# results/
+# data/

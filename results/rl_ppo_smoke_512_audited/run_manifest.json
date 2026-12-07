@@ -1,0 +1,355 @@
+{
+  "action": "one signed AC power request in [-1, 1], scaled to charge/discharge limits",
+  "algorithm": "PPO",
+  "completed_training_episodes": [
+    {
+      "forecast_condition": "severe",
+      "scenario_id": 19,
+      "terminal_soc_met": false,
+      "terminal_soc_pct": 79.16572567663694,
+      "training_step": 168
+    },
+    {
+      "forecast_condition": "perfect",
+      "scenario_id": 9,
+      "terminal_soc_met": false,
+      "terminal_soc_pct": 90.0,
+      "training_step": 336
+    },
+    {
+      "forecast_condition": "severe",
+      "scenario_id": 16,
+      "terminal_soc_met": false,
+      "terminal_soc_pct": 61.914918853297515,
+      "training_step": 504
+    }
+  ],
+  "data_limitations": "Synthetic controlled perturbations of one base profile; test scenarios were not used, but the split is not study-blind.",
+  "experiment_id": "stage_ppo_initial_baseline",
+  "forecast_horizon_steps": 12,
+  "input_sha256": {
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_02\\moderate.csv": "b7862ed662a0441d0be3bba9f8889aaefc652b0bbb908d7338616b8928dae8ec",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_02\\perfect.csv": "a892596106bfa8773fb73cf25e3bac53e2d7c2097f1264cd131e73f1c7579c19",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_02\\severe.csv": "06dd1dd070f2646ff2f43d612cf2f6b467856ba168693d46dc87d81aab2d5283",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_03\\moderate.csv": "89cc201887d51bcf1214262eccc45fc0751b5558a42f591ce92122580e8cd5ba",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_03\\perfect.csv": "835188322096eb47eaf2724a5c8e0fb904c223ee51fbefed83e17eae5ba40bd5",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_03\\severe.csv": "1c00f151cf384c5dced17766dc908c7617e554bf23dc72b24e020b5af81243a6",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_04\\moderate.csv": "24e80fa5ce8f5896e3518c81bbc5f3aaf78d25a788e4d9e8bc70674812178c63",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_04\\perfect.csv": "d1c879b91b620c987751c50840f30b32e2abd0cbd2d52ff005faf1138584ea1d",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_04\\severe.csv": "7d7ca6252fb6032cb7ad57466fe6644db7687f5e2e7c1805b3f68229f75d9e58",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_05\\moderate.csv": "e3dea0584efb05b50d6cc7bbc8b17045b37836537c08d5d9ad3a951f79d62304",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_05\\perfect.csv": "b1c77edaa2cae764cbcc8cde0b88a1e03bb5039d3898cbb3adb589fdc0bc57e3",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_05\\severe.csv": "e471b399660dc9fd75cafbaa1ba4575f78b2c6aee58ae22b4de4055895d0105b",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_07\\moderate.csv": "f4b02aa8775c307f7465360354d3f0e84ac22822290a5aa203899dcbc09241f6",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_07\\perfect.csv": "86260c91f8701f32bb85b726f60e65d631b4a165074ea59336b99d8844aa685f",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_07\\severe.csv": "ff90796136eb36982a0971857cc6d0203e51905629806a245c591e7f8eac82e1",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_08\\moderate.csv": "cf7fde5343614107c4f1770b535216cd37177ee218cff3e14f9be292772983a9",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_08\\perfect.csv": "d798de2565125d8cee029c7365fa45284c9efa46eadbc54055b9c899532031ac",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_08\\severe.csv": "ea6aeb7f714ebff61e00c0f369b5a552946496d058c8b0873d98cd00486d95db",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_09\\moderate.csv": "f241f532cff41ff66f22c0c4450495091402dbeda430de2614b2f655abe268a5",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_09\\perfect.csv": "5935bfa366a6477ccbb0d6d96bf60d900f5ff85bc60e377da546068bca290cbc",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_09\\severe.csv": "44c684a21f5c7c6fb0aee100be419059c7418967886278cff3ac518af1356e46",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_10\\moderate.csv": "2fdeb8e61e1523adf6a264b90395937977cfe7223769a9c736c14456761d6661",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_10\\perfect.csv": "915d111d694a698d3a8c1dbead63ce7d50b5eb168e13d20234cfd3d009b1abd1",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_10\\severe.csv": "ea0b02d32650253edd70b02fe5efc6f8474c98d288215a09fd0641f196010ca8",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_11\\moderate.csv": "c4e50b719b5f87a8c426d9ba7cd43aa908e240c75f8237b415323e41352a5954",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_11\\perfect.csv": "5ea43f5ff690d97b2c7b4a4d93fd7430e7f49bfc46fdb01de34d3eac2405632b",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_11\\severe.csv": "05857f1b3d0a83de06c747d77fef47c714fc54af5217172bfc2ca45c305c2453",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_12\\moderate.csv": "54f120806cd1babdca2f549a00c39e25a9b04cbae83e5a4bb99223fdd53b6ec4",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_12\\perfect.csv": "71a8abfdb7fac24a2b0b409db92f83ec56d58f184ef87f2722e890806eb1c8bb",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_12\\severe.csv": "ad14c0204479ac77f0c6e1111304c0ce9b34f6188e0ddb015fdd33dd189d5a06",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_14\\moderate.csv": "631185215150bfbc92be8cded26c94b0acae606a04c414a1d0c6fa66bacd14e6",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_14\\perfect.csv": "8ef52fab1b10b0b14c2d1e2e622979bd737356514670a4a9fcbd732e081732c0",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_14\\severe.csv": "6f4f4b1052185d5bf1d8a9446c0cd07b14136e8bf8f20bddb86e9af787fe332a",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_15\\moderate.csv": "8da040ed1f30181d41334a5cec08e59b8f5a51b66a7ffdc20147afcb8ed42bf4",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_15\\perfect.csv": "f56a82ee42c64c1cda8e6d4ae23c4a727fbb7cf92d18a0ec1576877ddb3f94c6",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_15\\severe.csv": "b072e6a18aa720a693a86e8fe618f17c264074c7594a0a4c2ddf3c54df78c7c4",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_16\\moderate.csv": "37fc6dd1096b7a3045238cfa6cc0baea61e39d2e32ab604f5e21c9b4586579bc",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_16\\perfect.csv": "a3ab5b1e5b86526d67a113b9f1ace8cc02e18d792c495d2a46326b616e6364a0",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_16\\severe.csv": "53266933a3f7b6b747fe06a1df22b0ed0b2afb6edbbe06bc7e22b1caf759af1e",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_19\\moderate.csv": "b5a048c2d8d1b5e8d62404d6ebd5ab7a9c964efad1775cbf8b3392ee6090b3fb",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_19\\perfect.csv": "732ed9ec08f9b7041f4fc0be791c4166e67bd0448b75ba3bcd0f4a2f3e7af217",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_19\\severe.csv": "f8ed2264454c0ba0598852378951e0efbbbe73abf3104c8669197522eb17b119",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_20\\moderate.csv": "2c2d700776dfdf3c05d97abfb2684f55b5aff1e6c73eca23d34de3d00ab2e7f4",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_20\\perfect.csv": "dfe50253737df1d6138d243a6896fc97f437d3ff20f5acf1a565cff631811105",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_20\\severe.csv": "84f32a849ae96bd6f451d384f8fda7acc857213a57b9f01ff0ea77112e277ccd"
+  },
+  "observation_normalization": "VecNormalize trained on training-partition episodes and frozen for validation",
+  "outputs": {
+    "model": "ppo_battery_policy.zip",
+    "observation_normalization": "observation_normalization.pkl",
+    "training_episode_audit": "training_episode_audit.json",
+    "validation_metrics": "validation_metrics.csv"
+  },
+  "policy": "MlpPolicy",
+  "ppo": {
+    "activation": "torch.nn.Tanh",
+    "actual_timesteps": 512,
+    "batch_size": 64,
+    "clip_range": 0.2,
+    "device": "cpu",
+    "ent_coef": 0.0,
+    "gae_lambda": 0.95,
+    "gamma": 1.0,
+    "learning_rate": 0.0003,
+    "max_grad_norm": 0.5,
+    "n_epochs": 10,
+    "n_steps": 128,
+    "policy_architecture": {
+      "policy": [
+        64,
+        64
+      ],
+      "value": [
+        64,
+        64
+      ]
+    },
+    "requested_timesteps": 512,
+    "seed": 42108,
+    "vf_coef": 0.5
+  },
+  "runtime_seconds": 6.810820099999546,
+  "scenario_split_path": "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\configs\\rl_scenario_split.json",
+  "scenario_split_sha256": "7f56ed50528f03aed22cd8017cd0dde9e5119ed84dbc4d28ec575452fad4183c",
+  "software": {
+    "gymnasium": "1.4.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "python": "3.12.10",
+    "stable_baselines3": "2.9.2",
+    "torch": "2.15.0+cpu"
+  },
+  "source_sha256": {
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\configs\\rl_scenario_split.json": "7f56ed50528f03aed22cd8017cd0dde9e5119ed84dbc4d28ec575452fad4183c",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\src\\battery_environment.py": "e5b85792797a0119aee7ececd28a27437d01067e35a5bc630decc79fb159274c",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\src\\gymnasium_battery_env.py": "b09b43c87f8ee57c96d472ded6d82f9b1a351f6c27b8b076c280e759e2847627",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\src\\rl_scenario_split.py": "718f054c28159055a5476d73c470b1500761a81abb775379b37c749159c61fe0",
+    "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\src\\train_ppo_battery.py": "2a6593e0bc02bc9a05ea4b317e1508337a1eae1aba156e1b68f9089a8886677d"
+  },
+  "status": "completed",
+  "system_config": {
+    "battery_capacity_kwh": 20.0,
+    "battery_throughput_cost": 0.005,
+    "charge_efficiency": 0.95,
+    "curtailment_cost": 0.001,
+    "discharge_efficiency": 0.95,
+    "grid_export_limit_kw": 10.0,
+    "grid_import_limit_kw": 15.0,
+    "initial_soc": 0.5,
+    "max_charge_kw": 5.0,
+    "max_discharge_kw": 5.0,
+    "maximum_soc": 0.9,
+    "minimum_soc": 0.2,
+    "terminal_soc": 0.5,
+    "terminal_soc_tolerance_pp": 0.01,
+    "time_step_hours": 1.0
+  },
+  "terminal_soc_penalty_cost_units_per_kwh": 1.0,
+  "test_partition_used": false,
+  "train_episode_cases": [
+    {
+      "forecast_condition": "perfect",
+      "scenario_id": 3
+    },
+    {
+      "forecast_condition": "moderate",
+      "scenario_id": 3
+    },
+    {
+      "forecast_condition": "severe",
+      "scenario_id": 3
+    },
+    {
+      "forecast_condition": "perfect",
+      "scenario_id": 4
+    },
+    {
+      "forecast_condition": "moderate",
+      "scenario_id": 4
+    },
+    {
+      "forecast_condition": "severe",
+      "scenario_id": 4
+    },
+    {
+      "forecast_condition": "perfect",
+      "scenario_id": 7
+    },
+    {
+      "forecast_condition": "moderate",
+      "scenario_id": 7
+    },
+    {
+      "forecast_condition": "severe",
+      "scenario_id": 7
+    },
+    {
+      "forecast_condition": "perfect",
+      "scenario_id": 8
+    },
+    {
+      "forecast_condition": "moderate",
+      "scenario_id": 8
+    },
+    {
+      "forecast_condition": "severe",
+      "scenario_id": 8
+    },
+    {
+      "forecast_condition": "perfect",
+      "scenario_id": 9
+    },
+    {
+      "forecast_condition": "moderate",
+      "scenario_id": 9
+    },
+    {
+      "forecast_condition": "severe",
+      "scenario_id": 9
+    },
+    {
+      "forecast_condition": "perfect",
+      "scenario_id": 11
+    },
+    {
+      "forecast_condition": "moderate",
+      "scenario_id": 11
+    },
+    {
+      "forecast_condition": "severe",
+      "scenario_id": 11
+    },
+    {
+      "forecast_condition": "perfect",
+      "scenario_id": 14
+    },
+    {
+      "forecast_condition": "moderate",
+      "scenario_id": 14
+    },
+    {
+      "forecast_condition": "severe",
+      "scenario_id": 14
+    },
+    {
+      "forecast_condition": "perfect",
+      "scenario_id": 15
+    },
+    {
+      "forecast_condition": "moderate",
+      "scenario_id": 15
+    },
+    {
+      "forecast_condition": "severe",
+      "scenario_id": 15
+    },
+    {
+      "forecast_condition": "perfect",
+      "scenario_id": 16
+    },
+    {
+      "forecast_condition": "moderate",
+      "scenario_id": 16
+    },
+    {
+      "forecast_condition": "severe",
+      "scenario_id": 16
+    },
+    {
+      "forecast_condition": "perfect",
+      "scenario_id": 19
+    },
+    {
+      "forecast_condition": "moderate",
+      "scenario_id": 19
+    },
+    {
+      "forecast_condition": "severe",
+      "scenario_id": 19
+    },
+    {
+      "forecast_condition": "perfect",
+      "scenario_id": 20
+    },
+    {
+      "forecast_condition": "moderate",
+      "scenario_id": 20
+    },
+    {
+      "forecast_condition": "severe",
+      "scenario_id": 20
+    }
+  ],
+  "train_scenario_ids": [
+    3,
+    4,
+    7,
+    8,
+    9,
+    11,
+    14,
+    15,
+    16,
+    19,
+    20
+  ],
+  "training_partition": "train",
+  "validation_episode_cases": [
+    {
+      "forecast_condition": "perfect",
+      "scenario_id": 2
+    },
+    {
+      "forecast_condition": "moderate",
+      "scenario_id": 2
+    },
+    {
+      "forecast_condition": "severe",
+      "scenario_id": 2
+    },
+    {
+      "forecast_condition": "perfect",
+      "scenario_id": 5
+    },
+    {
+      "forecast_condition": "moderate",
+      "scenario_id": 5
+    },
+    {
+      "forecast_condition": "severe",
+      "scenario_id": 5
+    },
+    {
+      "forecast_condition": "perfect",
+      "scenario_id": 10
+    },
+    {
+      "forecast_condition": "moderate",
+      "scenario_id": 10
+    },
+    {
+      "forecast_condition": "severe",
+      "scenario_id": 10
+    },
+    {
+      "forecast_condition": "perfect",
+      "scenario_id": 12
+    },
+    {
+      "forecast_condition": "moderate",
+      "scenario_id": 12
+    },
+    {
+      "forecast_condition": "severe",
+      "scenario_id": 12
+    }
+  ],
+  "validation_partition": "validation",
+  "validation_scenario_ids": [
+    2,
+    5,
+    10,
+    12
+  ]
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "training_step": 168,
+    "scenario_id": 19,
+    "forecast_condition": "severe",
+    "terminal_soc_pct": 79.16572567663694,
+    "terminal_soc_met": false
+  },
+  {
+    "training_step": 336,
+    "scenario_id": 9,
+    "forecast_condition": "perfect",
+    "terminal_soc_pct": 90.0,
+    "terminal_soc_met": false
+  },
+  {
+    "training_step": 504,
+    "scenario_id": 16,
+    "forecast_condition": "severe",
+    "terminal_soc_pct": 61.914918853297515,
+    "terminal_soc_met": false
+  }
+]

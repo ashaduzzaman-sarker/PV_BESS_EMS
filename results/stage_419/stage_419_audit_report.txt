@@ -1,0 +1,34 @@
+STAGE 4.19 — STATISTICAL REPRODUCIBILITY AUDIT
+==========================================================
+
+EXPERIMENT COMPLETENESS
+Summary rows: 180
+Validation rows: 180
+Unique experiment combinations: 180
+Validation passed: 180/180
+
+INPUT INTEGRITY
+Actual profile comparisons: 40
+All actual profiles identical across forecast conditions: True
+Maximum actual-input difference: 0
+
+INTERACTION REPRODUCIBILITY
+Interaction records checked: 120
+Maximum stored-vs-recomputed difference: 0
+
+INTERACTION SUMMARY
+forecast_condition  reserve_A_pct  reserve_B_pct  mean_difference  median_difference  bootstrap_ci_95_lower  bootstrap_ci_95_upper  positive_scenarios  negative_scenarios  loo_mean_min  loo_mean_max
+          moderate           20.0           30.0         0.019791           0.033658              -0.009340               0.042255                  15                   5      0.015645      0.031256
+          moderate           20.0           40.0         0.062409           0.089993               0.011143               0.107447                  15                   5      0.052334      0.080166
+          moderate           30.0           40.0         0.042618           0.064575               0.014750               0.070205                  14                   6      0.035714      0.048910
+            severe           20.0           30.0         0.018734           0.019310              -0.011779               0.049453                  12                   8      0.012548      0.025186
+            severe           20.0           40.0         0.054364           0.096186               0.001466               0.105153                  13                   7      0.045336      0.066266
+            severe           30.0           40.0         0.035630           0.039842               0.005595               0.064947                  13                   7      0.028832      0.043220
+
+OUTPUT FILES
+actual_input_integrity_audit.csv
+recomputed_forecast_effects.csv
+recomputed_reserve_effects.csv
+recomputed_interaction_scenario_differences.csv
+recomputed_interaction_statistics.csv
+interaction_reproducibility_check.csv

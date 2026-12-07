@@ -1,0 +1,10 @@
+scenario_id,forecast_condition,minimum_soc_pct,rows_168,soc_bounds,grid_import_limit,grid_export_limit,no_simultaneous_battery_modes,no_battery_export,power_balance,pv_allocation,battery_energy_balance,physical_validation_passed,terminal_soc_met
+1,perfect,20.0,True,True,True,True,True,True,True,True,True,True,True
+1,perfect,30.0,True,True,True,True,True,True,True,True,True,True,True
+1,perfect,40.0,True,True,True,True,True,True,True,True,True,True,True
+1,moderate,20.0,True,True,True,True,True,True,True,True,True,True,False
+1,moderate,30.0,True,True,True,True,True,True,True,True,True,True,True
+1,moderate,40.0,True,True,True,True,True,True,True,True,True,True,True
+1,severe,20.0,True,True,True,True,True,True,True,True,True,True,False
+1,severe,30.0,True,True,True,True,True,True,True,True,True,True,True
+1,severe,40.0,True,True,True,True,True,True,True,True,True,True,True

@@ -1,0 +1,71 @@
+{
+  "benchmark_type": "offline full-horizon solver comparison",
+  "config": {
+    "battery_capacity_kwh": 20.0,
+    "battery_throughput_cost": 0.005,
+    "charge_efficiency": 0.95,
+    "curtailment_cost": 0.001,
+    "discharge_efficiency": 0.95,
+    "grid_export_limit_kw": 10.0,
+    "grid_import_limit_kw": 15.0,
+    "initial_soc": 0.5,
+    "max_charge_kw": 5.0,
+    "max_discharge_kw": 5.0,
+    "maximum_soc": 0.9,
+    "minimum_soc": 0.2,
+    "terminal_soc": 0.5,
+    "terminal_soc_tolerance_pp": 0.01,
+    "time_step_hours": 1.0
+  },
+  "experiment_id": "optimization_algorithm_benchmark_24h",
+  "full_horizon_actual_information": true,
+  "gitignore_note": "results/ is ignored by the repository .gitignore",
+  "input_data_status": "SYNTHETIC_EXPERIMENTAL",
+  "input_path": "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\data\\forecasts\\stage_418\\scenario_01\\moderate.csv",
+  "input_rows_used": 24,
+  "input_sha256": "e688f24c757c36eaa71592b3bc34f888bf8dc31fb7d25b501c23b6a5d29ce163",
+  "input_slice": "scenario_01 moderate hours 0-23",
+  "metaheuristic_settings": {
+    "constraint_handling": "feasibility-first lexicographic fitness; fixed last-step action repair; environment projection enforces per-step physical limits",
+    "ga": {
+      "crossover": "per-gene arithmetic blend",
+      "elitism": 2,
+      "encoding": "real-valued signed AC battery power, T-1 optimized actions",
+      "initial_candidate": "zero-action schedule",
+      "mutation": "annealed Gaussian, per-gene probability max(1/dimension, 0.04)",
+      "selection": "3-way tournament"
+    },
+    "iterations": 40,
+    "population_size": 24,
+    "pso": {
+      "cognitive": 1.49445,
+      "encoding": "real-valued signed AC battery power, T-1 optimized actions",
+      "inertia": 0.729,
+      "initial_candidate": "zero-action schedule",
+      "social": 1.49445,
+      "velocity_limit_fraction_of_range": 0.2
+    },
+    "seeds": [
+      42101,
+      42102,
+      42103
+    ]
+  },
+  "results_path": "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\results\\optimization_algorithm_benchmark",
+  "software": {
+    "cbc": "PULP_CBC_CMD bundled solver",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "pulp": "3.3.2",
+    "python": "3.12.10"
+  },
+  "source_sha256": {
+    "src\\battery_environment.py": "e5b85792797a0119aee7ececd28a27437d01067e35a5bc630decc79fb159274c",
+    "src\\ems_optimizer.py": "930c051f4b490f60b7a454369cd68cf519b1daeef3bddd50fe5389b6158fdcb1",
+    "src\\metaheuristic_optimizers.py": "796e848f060eb1189c8f7fd4b72b34d3c0f84bbc2e24c5d2b37bac38fa198791",
+    "src\\run_optimization_benchmark.py": "cd2e63777e8ab61fa71bed6154404515b9ae4e6f404dd4927a4e72649078d59e"
+  },
+  "terminal_action_repair_for_metaheuristics": "last action computed to hit target if physically feasible",
+  "terminal_soc_is_hard_for_all_methods": true,
+  "terminal_soc_tolerance_pp": 0.01
+}

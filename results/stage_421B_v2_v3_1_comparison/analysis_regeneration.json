@@ -1,0 +1,11 @@
+{
+  "analysis_source_sha256": "284955ebcedcadd2fd81e26a6fe1202a321f45c67db32e2190124f2a8c75cfda",
+  "experiment_id": "stage_421B_v2_v3_1_comparison",
+  "forecast_files_reproduced": 60,
+  "forecast_generation_seed_rule": "41800 + scenario_id * 1009",
+  "forecast_generator_source_sha256": "9170e80113d62bcd92d6b5733cecf1076839f45b878aadb9332f7765dd136bb3",
+  "input_manifest_sha256_verified": true,
+  "maximum_forecast_reproduction_absolute_error": 3.552713678800501e-15,
+  "original_run_manifest_sha256": "b6e0cfc19a4c308f08e17e0b067450fab4cb3b48fad5bedd02dff663c1df473c",
+  "seed_field_labels_corrected": true
+}

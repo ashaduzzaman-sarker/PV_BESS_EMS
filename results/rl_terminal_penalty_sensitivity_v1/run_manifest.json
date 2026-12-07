@@ -1,0 +1,29 @@
+{
+  "analysis_id": "rl_terminal_penalty_sensitivity_v1",
+  "analysis_type": "retrospective fixed-dispatch reward-scale screen",
+  "controllers": [
+    "v2",
+    "v3_1"
+  ],
+  "dispatches_are_revalued_not_reoptimized": true,
+  "does_not_measure_policy_response_or_RL_training": true,
+  "input_path": "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\results\\stage_421B_v2_v3_1_comparison\\run_summary.csv",
+  "input_rows": 360,
+  "input_sha256": "6f00470202986d2b7d80764ce87428acea051727be10e11b634a28584a816e9e",
+  "output_path": "C:\\Users\\md.ashaduzzaman\\Desktop\\PV_BESS_EMS\\results\\rl_terminal_penalty_sensitivity_v1",
+  "penalty_definition": "weight * abs(terminal SOC deviation in percentage points) * battery capacity kWh / 100",
+  "penalty_weights_cost_units_per_kwh": [
+    0.0,
+    0.1,
+    0.5,
+    1.0,
+    2.0,
+    5.0,
+    10.0
+  ],
+  "software": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "python": "3.12.10"
+  }
+}

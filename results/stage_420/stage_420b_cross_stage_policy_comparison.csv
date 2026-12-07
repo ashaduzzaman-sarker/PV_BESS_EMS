@@ -1,0 +1,7 @@
+stage,forecast_condition,minimum_soc_pct,realized_operating_cost,grid_import_kwh,grid_export_kwh,battery_throughput_kwh,curtailment_kwh,sample_size
+4.16_single_scenario,original_synthetic_forecast,20.0,27.989091914810537,266.554183473,55.62773026000001,246.76797304662696,0.0,1
+4.16_single_scenario,original_synthetic_forecast,30.0,29.710972680379804,268.385559166,58.993381140000004,216.82993881,0.0,1
+4.16_single_scenario,original_synthetic_forecast,40.0,31.676805570399964,273.047535089,65.17272133,187.2218756124324,0.0,1
+4.17_twenty_scenario_mean,mixed_synthetic_scenarios,20.0,28.819037739358986,271.41780346418614,54.771857355375005,243.53286465691804,0.0,20
+4.17_twenty_scenario_mean,mixed_synthetic_scenarios,30.0,30.569085645750313,274.14768246049755,58.917054832956,215.91600810293602,0.0,20
+4.17_twenty_scenario_mean,mixed_synthetic_scenarios,40.0,32.519869935954326,278.1526765953183,64.33088345693001,188.42567259998057,0.0,20

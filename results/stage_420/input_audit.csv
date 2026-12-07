@@ -1,0 +1,5 @@
+file,rows,columns,missing_required_columns,status
+results\stage_418\forecast_condition_policy_statistics.csv,9,34,0,PASS
+results\stage_418\paired_forecast_comparisons.csv,9,13,0,PASS
+results\stage_418\paired_reserve_comparisons.csv,9,13,0,PASS
+results\stage_418\validation_report.csv,180,6,0,PASS

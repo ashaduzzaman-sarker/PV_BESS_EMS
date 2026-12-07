@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "dataset": "stage_418_synthetic_forecasts",
+  "scenario_id_range": [1, 20],
+  "split_unit": "scenario_id",
+  "split_seed": 42107,
+  "split_algorithm": "NumPy default_rng(seed).permutation of scenario IDs 2..20; assign first 11 to train, next 4 to validation, and final 4 to test; sort IDs within each partition.",
+  "development": [1],
+  "train": [3, 4, 7, 8, 9, 11, 14, 15, 16, 19, 20],
+  "validation": [2, 5, 10, 12],
+  "test": [6, 13, 17, 18],
+  "forecast_conditions_per_scenario": ["perfect", "moderate", "severe"],
+  "notes": [
+    "All forecast conditions for one scenario_id must stay in the same partition.",
+    "Scenario 01 is reserved as pilot-informed development data and excluded from train, validation, and test.",
+    "The split is for RL data-use discipline; scenario variants are correlated synthetic perturbations of one base profile, not independent sites.",
+    "Stage 4.21 controller results already exist for all scenario IDs, so test IDs are not study-blind; do not use them to tune an RL policy."
+  ]
+}

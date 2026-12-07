@@ -1,0 +1,10 @@
+scenario_id,forecast_condition,minimum_soc_pct,v2_cost_usd,v2_terminal_soc_pct,v2_terminal_soc_met,v2_physical_validation_passed,v3_cost_usd,v3_terminal_soc_pct,v3_terminal_soc_met,v3_physical_validation_passed,v3_1_cost_usd,v3_1_terminal_soc_pct,v3_1_terminal_soc_met,v3_1_physical_validation_passed,v3_minus_v2_cost_usd,v2_vs_v3_cost_eligible,v3_1_minus_v2_cost_usd,v2_vs_v3_1_cost_eligible,v3_1_minus_v3_cost_usd,v3_vs_v3_1_cost_eligible
+1,perfect,20,45.002377641677285,50.0,True,True,45.002377641677285,50.0,True,True,45.002377641677285,50.0,True,True,0.0,True,0.0,True,0.0,True
+1,perfect,30,44.17613480062742,50.0,True,True,44.17613480062742,50.0,True,True,44.17613480062742,50.0,True,True,0.0,True,0.0,True,0.0,True
+1,perfect,40,43.32894597022577,50.0,True,True,43.32894597022577,50.0,True,True,43.32894597022577,50.0,True,True,0.0,True,0.0,True,0.0,True
+1,moderate,20,44.62445731811728,50.08159450077146,False,True,44.62445731811728,50.08159450077146,False,True,44.605836943804206,50.0,True,True,,False,,False,,False
+1,moderate,30,44.078952952668374,50.0,True,True,44.078952952668374,50.0,True,True,44.07497915584307,50.0,True,True,0.0,True,-0.003973796825306408,True,-0.003973796825306408,True
+1,moderate,40,43.39426980551028,50.0,True,True,43.39426980551028,50.0,True,True,43.39426980551028,50.0,True,True,0.0,True,0.0,True,0.0,True
+1,severe,20,43.7790942668484,50.14279037635005,False,True,43.7790942668484,50.14279037635005,False,True,43.74461932495153,50.0,True,True,,False,,False,,False
+1,severe,30,43.28332737715722,50.0,True,True,43.28332737715722,50.0,True,True,43.275900911000704,50.0,True,True,0.0,True,-0.007426466156516653,True,-0.007426466156516653,True
+1,severe,40,42.86383222921688,50.0,True,True,42.86383222921688,50.0,True,True,42.86383222921688,50.0,True,True,0.0,True,0.0,True,0.0,True

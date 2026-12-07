@@ -1,0 +1,43 @@
+[
+  {
+    "episode_index": 1,
+    "first_action_training_step": 1,
+    "scenario_id": 19,
+    "forecast_condition": "severe",
+    "steps_completed": 168,
+    "completed": true,
+    "completed_training_step": 168,
+    "terminal_soc_pct": 79.16572567663694,
+    "terminal_soc_met": false
+  },
+  {
+    "episode_index": 2,
+    "first_action_training_step": 169,
+    "scenario_id": 9,
+    "forecast_condition": "perfect",
+    "steps_completed": 168,
+    "completed": true,
+    "completed_training_step": 336,
+    "terminal_soc_pct": 90.0,
+    "terminal_soc_met": false
+  },
+  {
+    "episode_index": 3,
+    "first_action_training_step": 337,
+    "scenario_id": 16,
+    "forecast_condition": "severe",
+    "steps_completed": 168,
+    "completed": true,
+    "completed_training_step": 504,
+    "terminal_soc_pct": 61.914918853297515,
+    "terminal_soc_met": false
+  },
+  {
+    "episode_index": 4,
+    "first_action_training_step": 505,
+    "scenario_id": 16,
+    "forecast_condition": "moderate",
+    "steps_completed": 8,
+    "completed": false
+  }
+]
